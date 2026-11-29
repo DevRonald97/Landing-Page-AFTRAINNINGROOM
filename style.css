@@ -1,0 +1,198 @@
+/* Variables de Colores*/
+:root {
+    --verde-claro: #abc502;
+    --gray: #99a6c4;
+}
+/* Etiquetas*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lato', sans-serif;
+}
+h1 {
+    font-size: 60px;
+    color: #ffff;
+    font-weight: 800;
+    margin: 20px 0;
+}
+h2 {
+    font-size: 28px;
+    color : var(--verde-claro);
+}
+a{
+    text-decoration: none;
+    color: #ffff;
+}
+p {
+    font-size: 15px;
+    color: #ffff;
+    margin: 0 0 20px 0;
+}
+/*Clases Reutilizables Flex*/
+.flex {
+    display: flex;
+}
+.jcontent {
+    justify-content: space-between;
+}
+.jitems {
+    justify-items: flex-start;
+}
+.aitems {
+    align-items: center;
+}
+.flex_order {
+    flex: 1;
+}
+.wrapper {
+    width: 80%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+/*BOTON*/
+.btn_primary {
+    background-color: var(--verde-claro);
+    color: #000;
+    font-size: 14px;
+    padding: 14px 40px;
+    font-weight: 800;
+    display: inline-block;
+    margin: 0;
+}
+.btn_service {
+    background-color: #000;
+    color: #ffff;
+    font-size: 14px;
+    padding: 14px 40px;
+    font-weight: 800;
+    display: inline-block;
+    margin: 0;
+}
+.btn_box_2 {
+    justify-content: flex-end;
+}
+/*SECCION HERO*/
+.cabecera {
+    background-image: url("./img/home01.jpg");
+    background-size: cover;
+    height: 100vh;
+}
+.nav__header{
+    background-color: black;
+    padding: 15px;
+    height: 10vh;
+}
+.logo {
+    color: var(--verde-claro);
+}
+.menu {
+    list-style: none;
+    gap: 30px;
+}
+.hero__main {
+    height: 90vh;
+}
+.sub__text {
+    color: var(--verde-claro);
+    font-size: 24px;
+    font-style: italic;
+}
+.sub__text::after {
+    content: "";
+    background-color: var(--verde-claro);
+    display: block;
+    width: 100px;
+    height: 1px;
+    margin: 15px 0 10px 0;
+}
+.sub__text > p {
+    margin: 20px;
+}
+/*SECCION DE SERVICIO*/
+.section__services {
+    background-color: #ffff;
+    height: 237px;
+}
+.services__box_1 {
+    background-image: url("./img/promo2.png");
+    background-color: var(--verde-claro);
+    background-size: cover;
+    position: relative;
+    padding: 30px;
+    bottom: 80px;
+}
+.services__box_1 .title_service {
+    color: #000;
+}
+.services__box_1 p {
+    color: #000;
+}
+.services__box_2 {
+    background-image: url("./img/promo1.jpg");
+    background-size: cover;
+    position: relative;
+    padding: 30px;
+    bottom: 80px;
+}
+.title_service::after {
+    content : "";
+    background-color: var(--verde-claro);
+    display: block;
+    width: 85px;
+    height: 1px;
+    margin: 15px 0 10px 0;
+}
+
+.tb__service p {
+    margin: 5px;
+}
+.days_service {
+    margin-right: 30px;
+}
+.tb__service .flex {
+    margin-bottom: 30px;
+}
+/*SECCION WHY CHOOSE US*/
+.section_choose_us p{
+    color: var(--gray);
+}
+.conteiner_choose {
+    padding: 100px 0;
+}
+.choose__title{
+    text-align: center;
+}
+.choose__title h2::after{
+    content: "";
+    background-color: var(--verde-claro);
+    display: block;
+    width: 85px;
+    height: 1px;
+    margin: 15px auto 10px auto;
+}
+.choose__title p {
+    margin-bottom: 48px;
+}
+.items {
+    text-align: center;
+    padding: 0 15px 0 15px;
+    margin-bottom: 24px;
+}
+.items h4 {
+    margin: 10px 0 20px 0;
+}
+.items p {
+    padding-bottom: 20px;
+}
+.icon {
+    color: var(--verde-claro);
+    display: inline-block;
+    font-size: 42px;
+    width: 80px;
+    height: 80px;
+    border: 2px solid var(--gray);
+    line-height: 1.8;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
