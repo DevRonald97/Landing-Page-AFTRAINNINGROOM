@@ -19,6 +19,7 @@ h1 {
 h2 {
     font-size: 28px;
     color : var(--verde-claro);
+    margin: 0 0 24px;
 }
 a{
     text-decoration: none;
@@ -195,4 +196,32 @@ p {
     line-height: 1.8;
     border-radius: 50%;
     margin-bottom: 20px;
+}
+/*ABOUT OUR GYM*/
+.about_gym {
+    background-color: #ebebeb;
+    padding: 100px 0;
+}
+.about_gym h2::after {
+    content: "";
+    display: block;
+    background-color: var(--verde-claro);
+    width: 85px;
+    height: 1px;
+    margin: 20px 0 10px 0;
+}
+.about_gym p {
+    color: var(--gray);
+}
+.about {
+    padding: 0 15px;
+}
+.about a {
+    display: inline-block;
+    margin-top: 30px;
+}
+.img_fluid {
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 1rem 3rem var(--gray);
 }
