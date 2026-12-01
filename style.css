@@ -85,11 +85,21 @@ p {
     height: 10vh;
 }
 .logo {
-    color: var(--verde-claro);
+    flex-shrink: 0;
+}
+.logo  img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    width: 40px;
 }
 .menu {
     list-style: none;
-    gap: 30px;
+    gap: 20px;
+}
+/*Menu Hamburguesa*/
+.menu__dropdown {
+    display: none;
 }
 .hero__main {
     height: 90vh;
@@ -255,4 +265,102 @@ p {
 .icon__play {
     color: #000;
     font-size: 42px;
+}
+
+/*Media Query*/
+/* Pantallas hasta 1400px */
+@media (max-width: 1400px) {
+    .wrapper {
+        width: 80%;
+    }
+}
+
+/* Pantallas hasta 1200px */
+@media (max-width: 1200px) {
+    .wrapper {
+        width: 80%;
+    }
+}
+
+/* Pantallas hasta 992px */
+@media (max-width: 992px) {
+    .wrapper {
+        width: 80%;
+    }
+    .section__services {
+        height: auto;
+    }
+    /*Menu Hamburguesa*/
+    .menu {
+        display: none;
+    }
+    .menu__dropdown {
+        display: flex;
+        background-color: #000;
+        border: none;
+        color: var(--verde-claro);
+        font-size: 25px;
+    }
+    /*Services*/
+    .services__box {
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+    .services__box_1, .services__box_2 {
+        width: 100%;
+        bottom: 50px;
+    }
+    /*Items*/
+    .Items_Choose{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .items {
+        width: 50%;
+    }
+    /*About Gym*/
+    .about_gym div:first-child{
+        display: block;
+        margin-bottom: 30px;
+    }
+    .video div:first-of-type {
+        width: 80%;
+    }
+}
+/* Pantallas hasta 768px */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 45px;
+    }
+    .wrapper {
+        width: 80%;
+    }
+    /*items*/
+    .Items_Choose{
+        display: block;
+        align-items: center;
+        justify-items: center;
+    }
+    .items {
+        width: 100%;
+    }
+}
+/* Pantallas hasta 576px */
+@media(max-width:  576px){
+    h1 {
+        font-size: 32px;
+    }
+}
+@media(max-width:  380px){
+    h1 {
+        font-size: 25px;
+    }
+    h2 {
+        font-size: 19px;
+    }
+    .subtext {
+        font-size: 12px;
+    }
+
 }
