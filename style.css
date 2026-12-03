@@ -266,6 +266,67 @@ p {
     color: #000;
     font-size: 42px;
 }
+/*OUR PACKAGES*/
+.packages {
+    padding: 200px 0;
+}
+.title_packages h2 {
+    text-align: center;
+}
+.title_packages h2::after {
+    content: "";
+    display: block;
+    background-color: var(--verde-claro);
+    width: 85px;
+    height: 1px;
+    margin: 20px auto 10px auto;
+}
+.col_packages{
+    justify-content: space-around;
+    gap: 20px;
+}
+.title_packages_items {
+    display: flex;
+    background-color: #000;
+    color: var(--verde-claro);
+    border-bottom: 1px solid var(--verde-claro);
+    margin:0 20px;
+    padding-top: 20px;
+    padding-bottom: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.title_packages_items p{
+    color: var(--verde-claro);
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+}
+.col_items {
+    background-color: #000;
+    color: #ffff;
+    margin: 0 15px;
+    /*padding: 0 15px;*/
+}
+
+.img_package {
+    width: 100%;
+    height: auto;
+}
+.list_packages {
+    background-color: #000;
+    color: #ffff;
+    margin: 0 0 16px 30px;
+    padding: 35px 30px;
+}
+.list_packages li{
+    margin: 8px 0;
+}
+.btn_package {
+    background-color: var(--verde-claro);
+    padding: 20px 0;
+    text-align: center;
+}
 /*FOOTE*/
 .footer_main {
     background-image: url("./img/footer-bg.jpg");
@@ -376,6 +437,13 @@ p {
     .video div:first-of-type {
         width: 80%;
     }
+    /*packages*/
+    .col_card {
+        display: block;
+    }
+    .col_items {
+        margin-bottom: 48px;
+    }
 }
 /* Pantallas hasta 768px */
 @media (max-width: 768px) {
@@ -400,13 +468,30 @@ p {
     h1 {
         font-size: 32px;
     }
+    .wrapper {
+        width: 90%;
+    }
+    /*footer*/
+    .footer_copyright {
+        padding: 25px 0;
+    }
+    .footer_copyright p{
+        width: 80%;
+        margin: 0;
+        font-size: 14px;
+        text-align: center;
+    }
 }
+
 @media(max-width:  380px){
     h1 {
         font-size: 25px;
     }
     h2 {
         font-size: 19px;
+    }
+    .wrapper {
+        width: 90%;
     }
     .subtext {
         font-size: 12px;
